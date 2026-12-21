@@ -34,9 +34,9 @@
       },
       "IgnoresAccessChecksToGenerator": {
         "type": "Direct",
-        "requested": "[1.0.0, )",
-        "resolved": "1.0.0",
-        "contentHash": "UDhFW6CDox6MYYSjSn7mEk6LK9UFmddWNeGxPaRWck9Fih5Qq9nTtekUFcQrpwb05ylHECOVRgS2ctjEAFz+Og=="
+        "requested": "[2.0.0, )",
+        "resolved": "2.0.0",
+        "contentHash": "mU1qBaF7iuuem6Eh8S9T9E3g3rM+opb+NU0AKC9WnZQQdgoXZXYMkNCPpSqB/j7Bsa9TiCRYhC68YIugr3A2ZA=="
       },
       "JavaScriptEngineSwitcher.Core": {
         "type": "Direct",
